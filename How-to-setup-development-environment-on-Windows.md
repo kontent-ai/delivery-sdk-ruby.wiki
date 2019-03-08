@@ -1,4 +1,4 @@
-# Prerequisites 
+# Installation
 
 Install [ruby] https://rubyinstaller.org/downloads/
 * use recommended version (currently Ruby+Devkit 2.5.3-1 (x64))
@@ -22,4 +22,7 @@ PREVIEW_KEY= <PLACE PREVIEW API KEY>
 SECURE_KEY<PLACE SECURE API KEY>
 ```
 * `bundle` (install all dependent packages)
-* `bundle exec rake` . run all Tests
+* `bundle exec rake` - runs all Tests
+
+![Analytics](https://kentico-ga-beacon.azurewebsites.net/api/UA-69014260-4/Kentico/delivery-sdk-ruby/wiki/How-to-setup-development-environment-on-Windows?pixel)
+
