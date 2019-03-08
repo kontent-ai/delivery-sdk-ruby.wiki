@@ -18,8 +18,8 @@ Add environment variable set
   * You could generate your own sample project [here](https://app.kenticocloud.com/sample-project-generator)
 ```
 PROJECT_ID=<PLACE PREVIEW API KEY>
-PREVIEW_KEY= <PLACE PREVIEW API KEY>
-SECURE_KEY<PLACE SECURE API KEY>
+PREVIEW_KEY=<PLACE PREVIEW API KEY>
+SECURE_KEY=<PLACE SECURE API KEY>
 ```
 * `bundle` (install all dependent packages)
 * `bundle exec rake` - runs all Tests
