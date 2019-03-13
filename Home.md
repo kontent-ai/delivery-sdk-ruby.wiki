@@ -4,6 +4,7 @@ Welcome to the delivery-sdk-ruby wiki!
 
 * **Articles:**
   * [How to setup a development environment on Windows](How-to-setup-development-environment-on-Windows)
+  * [Creating-new-releases](Creating-new-releases)
 
 ## Blog
 * [Kentico Cloud blog](https://kenticocloud.com/blog)
