@@ -15,7 +15,7 @@ Welcome to the delivery-sdk-ruby wiki!
 ## Product roadmap
 * [Kentico Cloud Roadmap](https://kenticocloud.com/roadmap)
 
-## Stack overflo
+## Stack overflow
 * [Stack Overfow](https://stackoverflow.com/tags/kentico-cloud)
 
 ![Analytics](https://kentico-ga-beacon.azurewebsites.net/api/UA-69014260-4/Kentico/delivery-sdk-ruby/wiki/Home?pixel)
