@@ -23,6 +23,10 @@ SECURE_KEY=<PLACE SECURE API KEY>
 * `bundle` (install all dependent packages)
 * `bundle exec rake` - runs all Tests
 
+If you want to run only one test, it is possible to use this command
+* `rake spec SPEC=<PATH-TO-TEST> SPEC_OPTS="-e \"test identification (first it parameter)\""`
+    * example `rake spec SPEC=spec/delivery_spec.rb SPEC_OPTS="-e \"handle empty value\""`
+
 # Build your package
 * `bundle` (install all dependent packages)
 * `rake build`
