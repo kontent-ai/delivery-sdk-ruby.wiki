@@ -7,16 +7,14 @@ Welcome to the delivery-sdk-ruby wiki!
   * [Creating new releases](Creating-new-releases)
 
 ## Blog
-* [Kentico Cloud blog](https://kenticocloud.com/blog)
+* [Kontent blog](https://kontent.ai/blog)
 
 ## Documentation
-* [Developer Hub](https://developer.kenticocloud.com/docs)
-* [API Reference](https://developer.kenticocloud.com/v1/reference)
+* [Developer Hub](https://docs.kontent.ai/)
+* [API Reference](https://docs.kontent.ai/reference/kentico-kontent-apis-overview)
 
 ## Product roadmap
-* [Kentico Cloud Roadmap](https://kenticocloud.com/roadmap)
+* [Kontent Roadmap](https://kontent.ai/roadmap)
 
 ## Stack overflow
-* [Stack Overfow](https://stackoverflow.com/tags/kentico-cloud)
-
-![Analytics](https://kentico-ga-beacon.azurewebsites.net/api/UA-69014260-4/Kentico/delivery-sdk-ruby/wiki/Home?pixel)
+* [Stack Overfow](https://stackoverflow.com/tags/kentico-kontent)
