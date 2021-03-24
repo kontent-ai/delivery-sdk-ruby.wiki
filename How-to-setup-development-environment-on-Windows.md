@@ -31,6 +31,3 @@ If you want to run only one test, it is possible to use this command
 * `bundle` (install all dependent packages)
 * `rake build`
   * creates file `delivery-sdk-ruby-<VERSION>.gem` file in the project's root folder
-
-![Analytics](https://kentico-ga-beacon.azurewebsites.net/api/UA-69014260-4/Kentico/delivery-sdk-ruby/wiki/How-to-setup-development-environment-on-Windows?pixel)
-
